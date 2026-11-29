@@ -1890,7 +1890,7 @@
     ]
    ],
    "heartRate": {
-    "restingBpm": null,
+    "restingBpm": 51,
     "sleepAverageBpm": null
    },
    "supplements": {
