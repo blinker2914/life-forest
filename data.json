@@ -2181,7 +2181,7 @@
    "training": [],
    "sleep": [],
    "heartRate": {
-    "restingBpm": null,
+    "restingBpm": 56,
     "sleepAverageBpm": null
    },
    "supplements": {
