@@ -1839,7 +1839,7 @@
       "checked": false
      }
     ],
-    "note": "未打卡"
+    "note": "当天打卡 11 / 12 项（明细未按项记录）"
    }
   },
   {
@@ -1956,7 +1956,7 @@
       "checked": false
      }
     ],
-    "note": "未打卡"
+    "note": "当天打卡 11 / 12 项（明细未按项记录）"
    }
   },
   {
@@ -1991,7 +1991,7 @@
    "training": [],
    "sleep": [],
    "heartRate": {
-    "restingBpm": null,
+    "restingBpm": 55,
     "sleepAverageBpm": null
    },
    "supplements": {
@@ -2057,18 +2057,18 @@
       "checked": false
      }
     ],
-    "note": "未打卡"
+    "note": "当天打卡 10 / 12 项（明细未按项记录）"
    }
   },
   {
    "date": "2026-11-29",
-   "closed": false,
+   "closed": true,
    "basal": 1497,
-   "activity": null,
-   "exercise": null,
+   "activity": 478,
+   "exercise": 0,
    "intake": 1357,
    "protein": 95,
-   "deficit": null,
+   "deficit": 618,
    "meals": [
     {
      "name": "早餐",
@@ -2158,7 +2158,7 @@
       "checked": false
      }
     ],
-    "note": "未打卡"
+    "note": "当天打卡 11 / 12 项（明细未按项记录）"
    }
   }
  ],
