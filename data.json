@@ -2066,8 +2066,8 @@
    "basal": 1497,
    "activity": null,
    "exercise": null,
-   "intake": 1100,
-   "protein": 60,
+   "intake": 1357,
+   "protein": 95,
    "deficit": null,
    "meals": [
     {
@@ -2084,9 +2084,9 @@
     },
     {
      "name": "其他",
-     "kcal": 100,
-     "protein": 3,
-     "food": "零零碎碎小吃（估计）"
+     "kcal": 357,
+     "protein": 38,
+     "food": "零碎小吃100/3 + 睡前酸奶57/10+鸡蛋70/6+乳清80/18 + 柚子4片50/1"
     }
    ],
    "training": [],
