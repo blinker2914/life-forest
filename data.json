@@ -1988,8 +1988,18 @@
      "food": "下午煎炸零食+晚饭，合计1400卡"
     }
    ],
-   "training": [],
-   "sleep": [],
+   "training": [
+    {
+     "name": "前臂倒立蝎子表演",
+     "summary": "破壁节表演：前臂倒立蝎子，做了，没什么问题，肩和前臂无不适"
+    }
+   ],
+   "sleep": [
+    [
+     "总时长",
+     "6 小时 56 分"
+    ]
+   ],
    "heartRate": {
     "restingBpm": 55,
     "sleepAverageBpm": null
@@ -2090,7 +2100,12 @@
     }
    ],
    "training": [],
-   "sleep": [],
+   "sleep": [
+    [
+     "总时长",
+     "5 小时"
+    ]
+   ],
    "heartRate": {
     "restingBpm": null,
     "sleepAverageBpm": null
@@ -2179,7 +2194,12 @@
     }
    ],
    "training": [],
-   "sleep": [],
+   "sleep": [
+    [
+     "总时长",
+     "6 小时 30 分"
+    ]
+   ],
    "heartRate": {
     "restingBpm": 56,
     "sleepAverageBpm": null
