@@ -2182,8 +2182,8 @@
    "basal": 1497,
    "activity": null,
    "exercise": 125,
-   "intake": 1035,
-   "protein": 64.5,
+   "intake": 1685,
+   "protein": 122.5,
    "deficit": null,
    "meals": [
     {
@@ -2197,6 +2197,12 @@
      "kcal": 585,
      "protein": 42,
      "food": "牛肉汉堡（牛肉饼+鸡蛋+生菜，无酱无芝士）+关东煮（魔芋丝2+豆腐2）"
+    },
+    {
+     "name": "晚餐",
+     "kcal": 650,
+     "protein": 58,
+     "food": "卤味（卤牛肉+猪肺+豆干）+清汤麻辣烫（猪血+生菜+白菜+莲藕+鹌鹑蛋）"
     },
     {
      "name": "其他",
