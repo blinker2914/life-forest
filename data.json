@@ -2178,13 +2178,13 @@
   },
   {
    "date": "2026-11-30",
-   "closed": false,
+   "closed": true,
    "basal": 1497,
-   "activity": null,
-   "exercise": 125,
+   "activity": 156,
+   "exercise": 189,
    "intake": 1685,
    "protein": 122.5,
-   "deficit": null,
+   "deficit": 157,
    "meals": [
     {
      "name": "早餐",
