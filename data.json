@@ -2182,8 +2182,8 @@
    "basal": 1497,
    "activity": null,
    "exercise": 125,
-   "intake": 965,
-   "protein": 58.5,
+   "intake": 1035,
+   "protein": 64.5,
    "deficit": null,
    "meals": [
     {
@@ -2200,9 +2200,9 @@
     },
     {
      "name": "其他",
-     "kcal": 120,
-     "protein": 1.5,
-     "food": "练前大香蕉一根"
+     "kcal": 190,
+     "protein": 7.5,
+     "food": "大香蕉一根120/1.5 + 家里鸡蛋一个70/6"
     }
    ],
    "training": [],
