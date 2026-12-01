@@ -2299,8 +2299,8 @@
    "basal": 1497,
    "activity": null,
    "exercise": 545,
-   "intake": 2380,
-   "protein": 157,
+   "intake": 2028,
+   "protein": 131,
    "deficit": null,
    "meals": [
     {
@@ -2317,9 +2317,9 @@
     },
     {
      "name": "晚餐",
-     "kcal": 940,
-     "protein": 68,
-     "food": "熏鸡1/4只+炒青菜+玉米虾仁饺一盘（12个）"
+     "kcal": 588,
+     "protein": 42,
+     "food": "熏鸡约120克+炒青菜+玉米虾仁饺约7个（60%）"
     },
     {
      "name": "其他",
