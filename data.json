@@ -2299,8 +2299,8 @@
    "basal": 1497,
    "activity": null,
    "exercise": 545,
-   "intake": 1540,
-   "protein": 90,
+   "intake": 2380,
+   "protein": 157,
    "deficit": null,
    "meals": [
     {
@@ -2316,10 +2316,16 @@
      "food": "牛肉火锅（牛肉约225克+牛肉丸2颗+青菜）+湿炒牛河一小碗"
     },
     {
+     "name": "晚餐",
+     "kcal": 940,
+     "protein": 68,
+     "food": "熏鸡1/4只+炒青菜+玉米虾仁饺一盘（12个）"
+    },
+    {
      "name": "其他",
-     "kcal": 410,
-     "protein": 6,
-     "food": "奶油蛋糕一块约350/5 + 小橘子2个约60/1"
+     "kcal": 310,
+     "protein": 5,
+     "food": "奶油蛋糕一小块约250/4 + 小橘子2个约60/1"
     }
    ],
    "training": [
