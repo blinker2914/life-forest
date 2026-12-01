@@ -2295,13 +2295,13 @@
   },
   {
    "date": "2026-12-01",
-   "closed": false,
+   "closed": true,
    "basal": 1497,
-   "activity": null,
+   "activity": 130,
    "exercise": 545,
    "intake": 2028,
    "protein": 131,
-   "deficit": null,
+   "deficit": 144,
    "meals": [
     {
      "name": "早餐",
