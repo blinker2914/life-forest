@@ -2485,9 +2485,9 @@
    "closed": false,
    "basal": 1497,
    "activity": null,
-   "exercise": 0,
-   "intake": 710,
-   "protein": 46,
+   "exercise": 400,
+   "intake": 823,
+   "protein": 59.5,
    "deficit": null,
    "meals": [
     {
@@ -2501,6 +2501,12 @@
      "kcal": 670,
      "protein": 45,
      "food": "饺子约10个+鸡蛋2个+豆浆一大碗约400毫升"
+    },
+    {
+     "name": "晚餐",
+     "kcal": 113,
+     "protein": 13.5,
+     "food": "光明好酸奶一杯135克"
     }
    ],
    "training": [],
