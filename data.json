@@ -2107,7 +2107,7 @@
     ]
    ],
    "heartRate": {
-    "restingBpm": null,
+    "restingBpm": 52,
     "sleepAverageBpm": null
    },
    "supplements": {
@@ -2398,6 +2398,10 @@
        ]
       }
      ]
+    },
+    {
+     "name": "战绳",
+     "summary": "战绳体能训练，手表385卡"
     }
    ],
    "sleep": [
