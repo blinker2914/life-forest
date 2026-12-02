@@ -2486,8 +2486,8 @@
    "basal": 1497,
    "activity": null,
    "exercise": 0,
-   "intake": 730,
-   "protein": 38,
+   "intake": 660,
+   "protein": 40,
    "deficit": null,
    "meals": [
     {
@@ -2498,9 +2498,9 @@
     },
     {
      "name": "午餐",
-     "kcal": 690,
-     "protein": 37,
-     "food": "饺子约10个+鸡蛋2个+汤一碗"
+     "kcal": 620,
+     "protein": 39,
+     "food": "饺子约10个+鸡蛋2个+豆浆一碗"
     }
    ],
    "training": [],
