@@ -2486,8 +2486,8 @@
    "basal": 1497,
    "activity": null,
    "exercise": 400,
-   "intake": 863,
-   "protein": 60.5,
+   "intake": 1523,
+   "protein": 129.5,
    "deficit": null,
    "meals": [
     {
@@ -2504,9 +2504,9 @@
     },
     {
      "name": "晚餐",
-     "kcal": 113,
-     "protein": 13.5,
-     "food": "光明好酸奶一杯135克"
+     "kcal": 773,
+     "protein": 82.5,
+     "food": "光明好酸奶一杯135克+切鸡约200克+冒菜（虾6只+牛肉几块+肥牛1片+青菜+莲藕少许）"
     },
     {
      "name": "其他",
