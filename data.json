@@ -2593,8 +2593,8 @@
    "basal": 1497,
    "activity": 0,
    "exercise": 160,
-   "intake": 740,
-   "protein": 58,
+   "intake": 1740,
+   "protein": 108,
    "deficit": null,
    "meals": [
     {
@@ -2611,8 +2611,9 @@
     },
     {
      "name": "晚餐",
-     "kcal": 0,
-     "protein": 0
+     "kcal": 1000,
+     "protein": 50,
+     "food": "下午+晚餐约1000千卡（用户估算）"
     },
     {
      "name": "其他",
