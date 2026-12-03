@@ -2515,7 +2515,12 @@
      "food": "大草莓4颗（每颗约顶平时2个）"
     }
    ],
-   "training": [],
+   "training": [
+    {
+     "name": "网球",
+     "summary": "网球课，手表381卡，约10分钟未计时，实际约400卡"
+    }
+   ],
    "sleep": [],
    "heartRate": {
     "restingBpm": null,
@@ -2584,7 +2589,7 @@
       "checked": false
      }
     ],
-    "note": "未打卡"
+    "note": "当天打卡 11 / 12 项（明细未按项记录）"
    }
   }
  ],
