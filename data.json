@@ -2593,8 +2593,8 @@
    "basal": 1497,
    "activity": 0,
    "exercise": 160,
-   "intake": 220,
-   "protein": 20,
+   "intake": 740,
+   "protein": 58,
    "deficit": null,
    "meals": [
     {
@@ -2605,8 +2605,9 @@
     },
     {
      "name": "午餐",
-     "kcal": 0,
-     "protein": 0
+     "kcal": 520,
+     "protein": 38,
+     "food": "烤鸡约一半+三文治一半+半片鸡蛋+沙拉/三文鱼/黑米饭少许"
     },
     {
      "name": "晚餐",
