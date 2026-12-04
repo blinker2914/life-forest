@@ -2771,8 +2771,8 @@
    "basal": 1497,
    "activity": 0,
    "exercise": 280,
-   "intake": 280,
-   "protein": 15,
+   "intake": 1030,
+   "protein": 70,
    "deficit": null,
    "meals": [
     {
@@ -2788,8 +2788,9 @@
     },
     {
      "name": "晚餐",
-     "kcal": 0,
-     "protein": 0
+     "kcal": 750,
+     "protein": 55,
+     "food": "潮汕菜约750卡（用户估算700-800）"
     },
     {
      "name": "其他",
