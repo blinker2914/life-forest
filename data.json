@@ -2771,8 +2771,8 @@
    "basal": 1497,
    "activity": 0,
    "exercise": 280,
-   "intake": 1030,
-   "protein": 70,
+   "intake": 1460,
+   "protein": 98,
    "deficit": null,
    "meals": [
     {
@@ -2783,8 +2783,9 @@
     },
     {
      "name": "午餐",
-     "kcal": 0,
-     "protein": 0
+     "kcal": 430,
+     "protein": 28,
+     "food": "牛肉粿条（牛肉吃完、粉一半、没喝汤）"
     },
     {
      "name": "晚餐",
