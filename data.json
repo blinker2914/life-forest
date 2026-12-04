@@ -2767,13 +2767,13 @@
   },
   {
    "date": "2026-12-04",
-   "closed": false,
+   "closed": true,
    "basal": 1497,
-   "activity": 0,
+   "activity": 334,
    "exercise": 280,
    "intake": 1460,
    "protein": 98,
-   "deficit": null,
+   "deficit": 651,
    "meals": [
     {
      "name": "早餐",
@@ -2868,7 +2868,7 @@
       "checked": false
      }
     ],
-    "note": "未打卡"
+    "note": "当天打卡 11 / 12 项（明细未按项记录）"
    }
   }
  ],
