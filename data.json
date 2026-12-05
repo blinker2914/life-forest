@@ -2963,8 +2963,8 @@
    "basal": 1497,
    "activity": 0,
    "exercise": 160,
-   "intake": 933,
-   "protein": 94.5,
+   "intake": 1053,
+   "protein": 121.5,
    "deficit": 0,
    "meals": [
     {
@@ -2981,9 +2981,9 @@
     },
     {
      "name": "晚餐",
-     "kcal": 113,
-     "protein": 13.5,
-     "food": "酸奶1份（光明）"
+     "kcal": 233,
+     "protein": 40.5,
+     "food": "酸奶1份（光明）+ 乳清1.5勺"
     }
    ],
    "training": [],
