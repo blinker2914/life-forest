@@ -2961,11 +2961,11 @@
    "date": "2026-12-05",
    "closed": true,
    "basal": 1497,
-   "activity": 215,
+   "activity": 324,
    "exercise": 160,
    "intake": 1053,
    "protein": 121.5,
-   "deficit": 819,
+   "deficit": 928,
    "meals": [
     {
      "name": "早餐",
@@ -3055,7 +3055,7 @@
       "checked": false
      }
     ],
-    "note": "当天打卡 0 / 12 项（明细未按项记录）"
+    "note": "当天打卡 11 / 12 项（明细未按项记录）"
    }
   }
  ],
