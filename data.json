@@ -2961,11 +2961,11 @@
    "date": "2026-12-05",
    "closed": true,
    "basal": 1497,
-   "activity": 0,
+   "activity": 215,
    "exercise": 160,
    "intake": 1053,
    "protein": 121.5,
-   "deficit": 0,
+   "deficit": 819,
    "meals": [
     {
      "name": "早餐",
