@@ -2963,24 +2963,27 @@
    "basal": 1497,
    "activity": 0,
    "exercise": 160,
-   "intake": 0,
-   "protein": 0,
+   "intake": 933,
+   "protein": 94.5,
    "deficit": 0,
    "meals": [
     {
      "name": "早餐",
-     "kcal": 0,
-     "protein": 0
+     "kcal": 270,
+     "protein": 16,
+     "food": "牛奶1盒+鸡蛋1个+面包一小块"
     },
     {
      "name": "午餐",
-     "kcal": 0,
-     "protein": 0
+     "kcal": 550,
+     "protein": 65,
+     "food": "鸡半份、鱿鱼三分之一、牛肉7-8块、青菜"
     },
     {
      "name": "晚餐",
-     "kcal": 0,
-     "protein": 0
+     "kcal": 113,
+     "protein": 13.5,
+     "food": "酸奶1份（光明）"
     }
    ],
    "training": [],
