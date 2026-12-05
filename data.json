@@ -2774,11 +2774,11 @@
    "date": "2026-12-04",
    "closed": true,
    "basal": 1497,
-   "activity": 334,
+   "activity": 234,
    "exercise": 280,
    "intake": 1460,
    "protein": 98,
-   "deficit": 651,
+   "deficit": 551,
    "meals": [
     {
      "name": "早餐",
