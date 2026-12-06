@@ -3149,8 +3149,8 @@
    "basal": 1497,
    "activity": 0,
    "exercise": 0,
-   "intake": 1240,
-   "protein": 94,
+   "intake": 1040,
+   "protein": 83,
    "deficit": 0,
    "meals": [
     {
@@ -3161,9 +3161,9 @@
     },
     {
      "name": "午餐",
-     "kcal": 1100,
-     "protein": 82,
-     "food": "GAGA牛肉饭+青菜+鸡胸肉1份+全麦面包2片"
+     "kcal": 900,
+     "protein": 71,
+     "food": "GAGA牛肉饭+青菜（没吃完）+鸡胸肉1份+全麦面包2片（薄切，合1片）"
     },
     {
      "name": "晚餐",
