@@ -3147,11 +3147,11 @@
    "date": "2026-12-06",
    "closed": true,
    "basal": 1497,
-   "activity": 0,
+   "activity": 395,
    "exercise": 0,
    "intake": 1560,
    "protein": 134,
-   "deficit": 0,
+   "deficit": 332,
    "meals": [
     {
      "name": "早餐",
