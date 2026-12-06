@@ -3149,14 +3149,15 @@
    "basal": 1497,
    "activity": 0,
    "exercise": 0,
-   "intake": 1100,
-   "protein": 82,
+   "intake": 1240,
+   "protein": 94,
    "deficit": 0,
    "meals": [
     {
      "name": "早餐",
-     "kcal": 0,
-     "protein": 0
+     "kcal": 140,
+     "protein": 12,
+     "food": "鸡蛋2个"
     },
     {
      "name": "午餐",
