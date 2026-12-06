@@ -3149,8 +3149,8 @@
    "basal": 1497,
    "activity": 0,
    "exercise": 0,
-   "intake": 1160,
-   "protein": 96,
+   "intake": 1560,
+   "protein": 134,
    "deficit": 0,
    "meals": [
     {
@@ -3167,9 +3167,9 @@
     },
     {
      "name": "晚餐",
-     "kcal": 120,
-     "protein": 13,
-     "food": "家里：青菜2块+肉片几片（牛肉/猪肉不确定）"
+     "kcal": 520,
+     "protein": 51,
+     "food": "家里：青菜2块+肉片几片；麻辣烫：青菜大碗+卤牛肉1份（东方树叶0卡）"
     }
    ],
    "training": [],
